@@ -1,0 +1,18 @@
+import React, { useContext } from "react";
+
+
+
+import { UserContext } from "../../context/user.context";
+import Navbar from "./Navbar";
+
+const DashboardLayout = ({ children }) => {
+  const { user } = useContext(UserContext);
+  return (
+    <div className="p-5 rounded">
+      <Navbar />
+      {user && <div>{children}</div>}
+    </div>
+  );
+};
+
+export default DashboardLayout;
