@@ -1,5 +1,4 @@
 // const crypto = require("crypto");
-
 const Session = require("../models/Session.js");
 const Question = require("../models/Question.js");
 
@@ -10,7 +9,7 @@ const Question = require("../models/Question.js");
 const createSession = async (req, res) => {
   try {
     // console.log("BODY:", req.body);
-    const { role, experience, topicsToFocus, description, questions } = req.body;
+    const { role, experience, topicsToFocus, description} = req.body;
     const userId = req.user._id;
 
     // const token = crypto.randomBytes(16).toString("hex");

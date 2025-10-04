@@ -53,7 +53,7 @@ const togglePinQuestion = async (req, res) => {
     if (!question) {
       return res.status(404).json({ message: "Question not found" });
     }
-
+            
     question.isPinned = !question.isPinned;
     await question.save();
 

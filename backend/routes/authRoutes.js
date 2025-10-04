@@ -7,7 +7,7 @@ const {
 } = require("../controllers/authController");
 const { protect } = require("../middlewares/authMiddleware");
 const upload = require("../middlewares/uploadMiddleware");
-
+ 
 
 router.post("/register", registerUser);
 router.post("/login", loginUser);
